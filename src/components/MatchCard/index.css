@@ -1,0 +1,31 @@
+/* Write your CSS here */
+.match-card {
+  background-color: #1e293b;
+  list-style-type: none;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  width: 320px;
+  height: 300px;
+  margin-left: 30px;
+}
+
+.team-logo {
+  width: 80px;
+}
+
+.team-name {
+  color: white;
+  font-size: 18px;
+}
+
+.result {
+  color: #e2e8f0;
+  font-size: 14px;
+}
+
+.status {
+  color: #18ed66;
+  font-weight: bold;
+}

@@ -1,0 +1,36 @@
+/* Write your CSS here */
+.latest-match-container {
+  margin-top: 20px;
+  width: 95%;
+}
+
+.latest-heading {
+  color: white;
+  font-size: 22px;
+}
+
+.latest-match-card {
+  background-color: #1e293b;
+  color: white;
+  padding: 20px;
+  border-radius: 8px;
+  height: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.latest-logo {
+  width: 120px;
+}
+
+.team {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.date,
+.venue,
+.result {
+  font-size: 14px;
+}

@@ -1,0 +1,12 @@
+/* Write your CSS here */
+.not-found-container {
+  background-color: #0f172a;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.not-found-image {
+  width: 300px;
+}
